@@ -9,5 +9,3 @@ $source share/runOnLSF.sh [Dataset directory] GT1S3B (/home/hirose/atlas/data/DC
 $source share/mergeRootFiles.sh hXXXX (XXXX: number)  
 $cd analysis/mkFRPlots/  
 $root -q -b -n 'mkFRPlots.C+O("hXXXX","GT1S3B")'  
-
-hogehoge  
